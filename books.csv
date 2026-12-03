@@ -1,16 +1,201 @@
-Title,Author,Genre,Description
-Harry Potter and the Philosopher's Stone,J.K. Rowling,Fantasy,"A young wizard discovers his magical abilities and attends a school of magic."
-The Hobbit,J.R.R. Tolkien,Fantasy Adventure,"A hobbit joins a journey to help dwarves reclaim their mountain home from a dragon."
-Percy Jackson and the Lightning Thief,Rick Riordan,Fantasy Adventure,"A boy discovers he is the son of a Greek god and goes on a dangerous quest."
-The Jungle Book,Rudyard Kipling,Adventure,"A child raised by wolves explores the jungle and learns about friendship and courage."
-Alice's Adventures in Wonderland,Lewis Carroll,Fantasy,"A curious girl falls into a strange world filled with unusual characters."
-The Alchemist,Paulo Coelho,Adventure Fiction,"A shepherd travels in search of treasure and learns to follow his dreams."
-Wings of Fire,A.P.J. Abdul Kalam and Arun Tiwari,Autobiography,"The life story of A.P.J. Abdul Kalam and his journey from childhood to becoming a scientist and president."
-The Blue Umbrella,Ruskin Bond,Children's Fiction,"A young girl in a Himalayan village owns a beautiful umbrella that attracts attention."
-Malgudi Days,R.K. Narayan,Short Stories,"A collection of stories about everyday life and memorable characters in the fictional town of Malgudi."
-The Diary of a Young Girl,Anne Frank,Autobiography,"A diary describing the thoughts and experiences of a Jewish girl hiding during World War II."
-Wonder,R.J. Palacio,Children's Fiction,"A boy with a facial difference starts school and teaches others about kindness and acceptance."
-Charlotte's Web,E.B. White,Children's Fiction,"A pig and a spider become friends in a heartwarming story about loyalty."
-The Secret Garden,Frances Hodgson Burnett,Children's Fiction,"A lonely girl discovers a hidden garden and helps bring it back to life."
-Around the World in Eighty Days,Jules Verne,Adventure,"A man attempts to travel around the world in eighty days."
-Treasure Island,Robert Louis Stevenson,Adventure,"A boy finds a treasure map and joins a dangerous voyage in search of buried treasure."
+Title,Author,Genre,Year,Pages,Rating,Age_Group,Description
+Harry Potter and the Philosopher's Stone,J.K. Rowling,Fantasy,1997,223,4.5,Kids,A young wizard discovers his magical abilities and attends a school of magic.
+The Hobbit,J.R.R. Tolkien,Fantasy,1937,310,4.3,All Ages,A hobbit joins a journey to help dwarves reclaim their mountain home from a dragon.
+Percy Jackson and the Lightning Thief,Rick Riordan,Fantasy,2005,377,4.3,Kids,A boy discovers he is the son of a Greek god and goes on a dangerous quest.
+The Jungle Book,Rudyard Kipling,Adventure,1894,277,3.9,Kids,A child raised by wolves explores the jungle and learns about friendship and courage.
+Alice's Adventures in Wonderland,Lewis Carroll,Fantasy,1865,200,4.0,Kids,A curious girl falls into a strange world filled with unusual characters.
+The Alchemist,Paulo Coelho,Adventure,1988,208,3.9,Adult,A shepherd travels in search of treasure and learns to follow his dreams.
+Wings of Fire,A.P.J. Abdul Kalam and Arun Tiwari,Biography,1999,180,4.2,Adult,The life story of A.P.J. Abdul Kalam and his journey from childhood to becoming a scientist and president.
+The Blue Umbrella,Ruskin Bond,Children's Fiction,1980,74,4.1,Kids,A young girl in a Himalayan village owns a beautiful umbrella that attracts attention.
+Malgudi Days,R.K. Narayan,Short Stories,1943,256,4.2,All Ages,A collection of stories about everyday life and memorable characters in the fictional town of Malgudi.
+The Diary of a Young Girl,Anne Frank,Biography,1947,283,4.2,Teen,A diary describing the thoughts and experiences of a Jewish girl hiding during World War II.
+Wonder,R.J. Palacio,Children's Fiction,2012,310,4.4,Kids,A boy with a facial difference starts school and teaches others about kindness and acceptance.
+Charlotte's Web,E.B. White,Children's Fiction,1952,192,4.2,Kids,A pig and a spider become friends in a heartwarming story about loyalty.
+The Secret Garden,Frances Hodgson Burnett,Children's Fiction,1911,331,4.1,Kids,A lonely girl discovers a hidden garden and helps bring it back to life.
+Around the World in Eighty Days,Jules Verne,Adventure,1872,256,3.9,All Ages,A man attempts to travel around the world in eighty days.
+Treasure Island,Robert Louis Stevenson,Adventure,1883,292,3.8,All Ages,A boy finds a treasure map and joins a dangerous voyage in search of buried treasure.
+The Fellowship of the Ring,J.R.R. Tolkien,Fantasy,1954,423,4.4,All Ages,A humble hobbit inherits a ring of terrible power and sets out with eight companions to destroy it.
+The Two Towers,J.R.R. Tolkien,Fantasy,1954,352,4.4,All Ages,"The Fellowship is broken, and its members fight separate battles as darkness spreads across Middle-earth."
+The Return of the King,J.R.R. Tolkien,Fantasy,1955,416,4.5,All Ages,Armies gather for the final battle while two hobbits struggle toward the fires of Mount Doom.
+"The Lion, the Witch and the Wardrobe",C.S. Lewis,Fantasy,1950,208,4.2,Kids,Four siblings step through a wardrobe into Narnia and help a lion defeat a wicked white witch.
+A Game of Thrones,George R.R. Martin,Fantasy,1996,694,4.5,Adult,Noble houses scheme for the Iron Throne while an ancient threat awakens in the frozen north.
+The Name of the Wind,Patrick Rothfuss,Fantasy,2007,662,4.5,Adult,A legendary innkeeper recounts his youth as a gifted orphan who became a famed magician and musician.
+Mistborn: The Final Empire,Brandon Sanderson,Fantasy,2006,541,4.5,Adult,A street thief with rare magical powers joins a crew plotting to overthrow an immortal tyrant.
+The Way of Kings,Brandon Sanderson,Fantasy,2010,1007,4.7,Adult,"On a storm-battered world of knights and spren, a slave, a soldier and a scholar are drawn into war."
+American Gods,Neil Gaiman,Fantasy,2001,465,4.1,Adult,An ex-convict becomes bodyguard to a mysterious old man and is swept into a war between old and new gods.
+Coraline,Neil Gaiman,Fantasy,2002,162,4.1,Kids,A girl discovers a hidden door to a mirror home where an Other Mother wants to keep her forever.
+The Graveyard Book,Neil Gaiman,Fantasy,2008,312,4.2,Kids,An orphaned boy is raised by ghosts in a graveyard while a killer still hunts him.
+Stardust,Neil Gaiman,Fantasy,1999,248,4.1,Adult,A young man crosses a wall into the land of Faerie to retrieve a fallen star for the girl he loves.
+Good Omens,Terry Pratchett and Neil Gaiman,Fantasy,1990,412,4.3,Adult,An angel and a demon who like Earth try to stop the apocalypse after misplacing the Antichrist.
+Eragon,Christopher Paolini,Fantasy,2002,509,3.9,Teen,A farm boy finds a dragon egg and is thrust into a rebellion against a cruel king.
+The Golden Compass,Philip Pullman,Fantasy,1995,399,4.0,Teen,A fearless girl travels north to rescue kidnapped children and uncovers the mystery of Dust.
+A Wizard of Earthsea,Ursula K. Le Guin,Fantasy,1968,183,4.0,Teen,A gifted young mage unleashes a shadow and must hunt it across the sea to restore balance.
+The Princess Bride,William Goldman,Fantasy,1973,398,4.2,All Ages,"A farm boy turned pirate battles giants, swordsmen and a prince to rescue his true love."
+Harry Potter and the Chamber of Secrets,J.K. Rowling,Fantasy,1998,341,4.4,Kids,"Mysterious attacks petrify students at Hogwarts, and Harry must find the heir behind a hidden chamber."
+Harry Potter and the Prisoner of Azkaban,J.K. Rowling,Fantasy,1999,435,4.6,Kids,"An escaped prisoner is rumored to be hunting Harry, and secrets about his past come to light."
+Howl's Moving Castle,Diana Wynne Jones,Fantasy,1986,329,4.3,Teen,A girl cursed into old age takes shelter in a wizard's walking castle and tries to break the spell.
+The Lies of Locke Lamora,Scott Lynch,Fantasy,2006,499,4.3,Adult,A charming con artist and his gang of thieves pull elaborate heists in a canal city of intrigue.
+Circe,Madeline Miller,Fantasy,2018,393,4.3,Adult,"The witch of Greek myth recounts her exile, her magic and her encounters with gods and heroes."
+The Song of Achilles,Madeline Miller,Fantasy,2011,378,4.4,Adult,The bond between Achilles and Patroclus is retold across the years leading to the Trojan War.
+Six of Crows,Leigh Bardugo,Fantasy,2015,465,4.5,Teen,A crew of outcasts attempts an impossible heist to break into a fortress and win a fortune.
+The Night Circus,Erin Morgenstern,Fantasy,2011,387,4.0,Adult,Two young magicians are bound in a mysterious duel inside a black-and-white circus that opens at night.
+Dune,Frank Herbert,Science Fiction,1965,412,4.3,Adult,A noble family takes control of a desert planet whose spice is the most valuable substance in the universe.
+Foundation,Isaac Asimov,Science Fiction,1951,255,4.2,Adult,A mathematician predicts the fall of a galactic empire and creates a plan to shorten the dark age.
+Ender's Game,Orson Scott Card,Science Fiction,1985,324,4.3,Teen,A gifted child is trained in a brutal space academy to command humanity's fleet against an alien enemy.
+The Hitchhiker's Guide to the Galaxy,Douglas Adams,Science Fiction,1979,224,4.2,All Ages,"Moments before Earth is demolished, an ordinary man is whisked into a comic adventure across space."
+The Martian,Andy Weir,Science Fiction,2011,369,4.4,Adult,An astronaut stranded on Mars uses science and humor to survive until a rescue is possible.
+Project Hail Mary,Andy Weir,Science Fiction,2021,476,4.5,Adult,A lone astronaut wakes with no memory aboard a ship and must save Earth with an unlikely ally.
+Ready Player One,Ernest Cline,Science Fiction,2011,374,4.2,Teen,"In a bleak future, a teenager hunts for a hidden prize inside a vast virtual reality world."
+The Time Machine,H.G. Wells,Science Fiction,1895,118,3.9,All Ages,"An inventor travels to the year 802,701 and discovers the strange future of humanity."
+Twenty Thousand Leagues Under the Sea,Jules Verne,Science Fiction,1870,426,3.9,All Ages,A professor joins the mysterious Captain Nemo aboard the submarine Nautilus on an undersea voyage.
+Childhood's End,Arthur C. Clarke,Science Fiction,1953,224,4.1,Adult,"Benevolent aliens arrive and bring peace to Earth, but their true purpose changes humanity forever."
+2001: A Space Odyssey,Arthur C. Clarke,Science Fiction,1968,297,4.1,Adult,A mysterious monolith leads astronauts on a voyage to Jupiter with an intelligent but dangerous computer.
+The Left Hand of Darkness,Ursula K. Le Guin,Science Fiction,1969,304,4.1,Adult,An envoy visits a frozen world whose people have no fixed gender and struggles to understand them.
+The Dispossessed,Ursula K. Le Guin,Science Fiction,1974,387,4.2,Adult,A physicist travels from an anarchist moon to its wealthy twin planet to share a revolutionary idea.
+The Three-Body Problem,Liu Cixin,Science Fiction,2008,399,4.0,Adult,A secret military project makes contact with an alien civilization on the brink of its own collapse.
+Station Eleven,Emily St. John Mandel,Science Fiction,2014,333,4.1,Adult,A traveling theatre troupe performs Shakespeare in the aftermath of a devastating flu pandemic.
+Do Androids Dream of Electric Sheep?,Philip K. Dick,Science Fiction,1968,210,4.1,Adult,A bounty hunter tracks rogue androids in a ruined future and questions what makes someone human.
+Slaughterhouse-Five,Kurt Vonnegut,Science Fiction,1969,275,4.1,Adult,"A soldier becomes unstuck in time, reliving the bombing of Dresden and a captivity among aliens."
+Red Rising,Pierce Brown,Science Fiction,2014,382,4.3,Adult,A miner on Mars infiltrates the ruling elite to bring down the caste system that enslaves his people.
+The Hunger Games,Suzanne Collins,Dystopian,2008,374,4.3,Teen,A teenage girl volunteers to take her sister's place in a televised fight to the death.
+Divergent,Veronica Roth,Dystopian,2011,487,4.2,Teen,"In a society divided into factions, a girl who fits no single group uncovers a deadly conspiracy."
+The Maze Runner,James Dashner,Dystopian,2009,375,4.0,Teen,"A boy wakes with no memory in a glade surrounded by a deadly, shifting maze."
+Brave New World,Aldous Huxley,Dystopian,1932,311,4.0,Adult,"An engineered, pleasure-driven society is challenged by a man raised outside of it."
+1984,George Orwell,Dystopian,1949,328,4.2,Adult,A man working for a totalitarian regime of constant surveillance secretly begins to rebel.
+Fahrenheit 451,Ray Bradbury,Dystopian,1953,249,4.0,Teen,A fireman whose job is to burn books starts to question the society he serves.
+Animal Farm,George Orwell,Dystopian,1945,112,4.0,Teen,"Farm animals overthrow their owner, but their revolution slowly turns into tyranny."
+The Handmaid's Tale,Margaret Atwood,Dystopian,1985,311,4.1,Adult,"In a theocratic regime, a woman forced to bear children for the elite recalls her former life."
+The Giver,Lois Lowry,Dystopian,1993,208,4.1,Teen,A boy in a seemingly perfect community is chosen to hold memories of the past and learns its dark truths.
+Never Let Me Go,Kazuo Ishiguro,Dystopian,2005,288,3.9,Adult,Students at an English boarding school slowly discover the purpose for which they were raised.
+Lord of the Flies,William Golding,Dystopian,1954,224,3.7,Teen,Stranded schoolboys on a deserted island descend from order into savagery.
+The Road,Cormac McCarthy,Dystopian,2006,287,3.9,Adult,"A father and son walk through a burned America toward the coast, struggling to survive."
+The Hound of the Baskervilles,Arthur Conan Doyle,Mystery,1902,256,4.1,All Ages,Sherlock Holmes investigates a family curse and a monstrous spectral hound on the moors.
+The Adventures of Sherlock Holmes,Arthur Conan Doyle,Mystery,1892,307,4.3,All Ages,Twelve short cases showcase the brilliant deductions of the world's most famous detective.
+Murder on the Orient Express,Agatha Christie,Mystery,1934,256,4.2,Adult,Hercule Poirot investigates a murder aboard a snowbound train full of suspects.
+And Then There Were None,Agatha Christie,Mystery,1939,272,4.3,Adult,Ten strangers on an isolated island are killed one by one according to a nursery rhyme.
+The Girl with the Dragon Tattoo,Stieg Larsson,Thriller,2005,465,4.1,Adult,A journalist and a gifted hacker investigate a decades-old disappearance in a wealthy family.
+Gone Girl,Gillian Flynn,Thriller,2012,422,4.1,Adult,"On their anniversary a wife vanishes, and her husband becomes the prime suspect."
+The Girl on the Train,Paula Hawkins,Thriller,2015,395,3.9,Adult,A commuter becomes entangled in a missing-person case she glimpses from the window of her train.
+The Da Vinci Code,Dan Brown,Thriller,2003,454,3.9,Adult,A symbologist races across Europe to decode a trail of clues hidden in art and history.
+Big Little Lies,Liane Moriarty,Mystery,2014,460,4.3,Adult,"Three mothers' lives unravel in a suburban community, leading up to a mysterious death."
+The Silent Patient,Alex Michaelides,Thriller,2019,336,4.1,Adult,"A woman who shot her husband refuses to speak, and a psychotherapist is determined to find out why."
+In the Woods,Tana French,Mystery,2007,429,3.9,Adult,A detective haunted by a childhood event investigates the murder of a girl in the same woods.
+Rebecca,Daphne du Maurier,Mystery,1938,449,4.3,Adult,A new bride is haunted by the memory of her husband's glamorous first wife at the Manderley estate.
+The Maltese Falcon,Dashiell Hammett,Mystery,1930,217,4.0,Adult,A hard-boiled detective is drawn into a deadly hunt for a priceless jeweled statuette.
+The Talented Mr. Ripley,Patricia Highsmith,Thriller,1955,290,3.9,Adult,A charming young con man takes over the identity of a wealthy man he admires.
+Shutter Island,Dennis Lehane,Thriller,2003,369,4.1,Adult,A US Marshal investigates a patient's disappearance from a hospital for the criminally insane.
+The Secret History,Donna Tartt,Mystery,1992,559,4.2,Adult,A group of classics students at an elite college are bound together by a murder they commit.
+Dracula,Bram Stoker,Horror,1897,418,4.0,Adult,A group of friends battles the ancient vampire Count Dracula as he sets out to conquer England.
+The Shining,Stephen King,Horror,1977,447,4.3,Adult,A writer becomes caretaker of an isolated hotel whose evil spirits take hold of him and his family.
+It,Stephen King,Horror,1986,1138,4.3,Adult,A group of childhood friends reunite to fight a shape-shifting evil that haunts their town.
+Misery,Stephen King,Horror,1987,310,4.2,Adult,A novelist is held captive by his self-proclaimed number-one fan after a car accident.
+The Strange Case of Dr Jekyll and Mr Hyde,Robert Louis Stevenson,Horror,1886,141,3.9,All Ages,A respectable doctor's experiment unleashes a sinister alter ego on the streets of London.
+Frankenstein,Mary Shelley,Horror,1818,280,3.8,Adult,A young scientist creates a living being from dead matter and is haunted by the consequences.
+The Haunting of Hill House,Shirley Jackson,Horror,1959,246,3.9,Adult,"Four people stay in a notoriously haunted mansion, and its darkness slowly claims one of them."
+The Picture of Dorian Gray,Oscar Wilde,Classic,1890,254,4.1,Adult,A beautiful young man stays youthful while a hidden portrait records his growing corruption.
+Pride and Prejudice,Jane Austen,Romance,1813,279,4.3,All Ages,Elizabeth Bennet and the proud Mr. Darcy overcome misjudgments and social class to find love.
+Persuasion,Jane Austen,Romance,1817,249,4.2,All Ages,"Years after refusing a proposal, Anne Elliot meets the naval officer she once loved again."
+Jane Eyre,Charlotte Brontë,Romance,1847,532,4.2,Adult,An orphaned governess falls in love with her mysterious employer and uncovers a secret in his house.
+Wuthering Heights,Emily Brontë,Romance,1847,342,3.9,Adult,A passionate and destructive love between Heathcliff and Catherine unfolds on the Yorkshire moors.
+Little Women,Louisa May Alcott,Romance,1868,449,4.1,All Ages,"Four March sisters grow up during the Civil War, each pursuing her own dreams."
+Anne of Green Gables,L.M. Montgomery,Children's Fiction,1908,320,4.3,Kids,An imaginative orphan girl wins hearts after being mistakenly sent to a farm on Prince Edward Island.
+The Notebook,Nicholas Sparks,Romance,1996,214,4.1,Adult,"An elderly man reads from a worn notebook to his wife, recalling their enduring love story."
+Me Before You,Jojo Moyes,Romance,2012,369,4.3,Adult,A cheerful young woman becomes caregiver to a paralyzed man and changes both of their lives.
+Outlander,Diana Gabaldon,Romance,1991,850,4.2,Adult,A nurse in 1945 is swept back to 18th-century Scotland and falls for a young Highland warrior.
+The Fault in Our Stars,John Green,Young Adult,2012,313,4.1,Teen,Two teenagers with cancer meet in a support group and fall in love.
+Eleanor Oliphant Is Completely Fine,Gail Honeyman,Literary Fiction,2017,327,4.3,Adult,A socially isolated woman's carefully routine life changes when she meets a kind colleague.
+Anna Karenina,Leo Tolstoy,Romance,1878,864,4.1,Adult,A married aristocrat's affair with a charming officer leads to tragedy in imperial Russia.
+Gone with the Wind,Margaret Mitchell,Historical Fiction,1936,1037,4.3,Adult,A headstrong Southern belle fights to survive and love through the American Civil War.
+The Great Gatsby,F. Scott Fitzgerald,Classic,1925,180,3.9,Adult,A mysterious millionaire throws lavish parties in pursuit of the woman he lost in the Jazz Age.
+To Kill a Mockingbird,Harper Lee,Classic,1960,281,4.3,Teen,A young girl watches her lawyer father defend a Black man falsely accused in a racially divided Alabama town.
+The Catcher in the Rye,J.D. Salinger,Classic,1951,277,3.8,Teen,A disillusioned teenager wanders New York City after being expelled from his prep school.
+Of Mice and Men,John Steinbeck,Classic,1937,107,3.9,Teen,Two migrant farm workers dream of land of their own during the Great Depression.
+Crime and Punishment,Fyodor Dostoevsky,Classic,1866,545,4.2,Adult,A poor student commits murder and is tormented by guilt and the pursuit of a determined investigator.
+The Brothers Karamazov,Fyodor Dostoevsky,Classic,1880,796,4.4,Adult,Three brothers with very different natures are caught up in a patricide and questions of faith.
+War and Peace,Leo Tolstoy,Historical Fiction,1869,1225,4.1,Adult,Aristocratic families' lives intertwine through Napoleon's invasion of Russia.
+Les Misérables,Victor Hugo,Historical Fiction,1862,1463,4.2,Adult,An ex-convict seeks redemption in 19th-century France while pursued by an unyielding police inspector.
+The Count of Monte Cristo,Alexandre Dumas,Adventure,1844,1276,4.3,All Ages,"Wrongly imprisoned, a sailor escapes, finds a fortune and plots an elaborate revenge."
+A Tale of Two Cities,Charles Dickens,Historical Fiction,1859,489,3.9,Adult,Lives intertwine in London and Paris during the turmoil of the French Revolution.
+A Christmas Carol,Charles Dickens,Classic,1843,104,4.0,All Ages,A miserly old man is visited by three ghosts on Christmas Eve and given a chance to change.
+The Old Man and the Sea,Ernest Hemingway,Classic,1952,127,3.8,All Ages,An aging fisherman battles a giant marlin far out in the Gulf Stream.
+One Hundred Years of Solitude,Gabriel García Márquez,Literary Fiction,1967,417,4.1,Adult,The magical rise and fall of the Buendía family in the mythical town of Macondo.
+The Stranger,Albert Camus,Philosophy,1942,123,4.0,Adult,An emotionally detached man in Algiers commits a senseless murder and faces society's judgment.
+The Metamorphosis,Franz Kafka,Classic,1915,96,3.9,Adult,A traveling salesman wakes one morning to find he has been transformed into a giant insect.
+Siddhartha,Hermann Hesse,Philosophy,1922,152,4.0,Adult,A young man in ancient India leaves home to seek spiritual enlightenment.
+The Little Prince,Antoine de Saint-Exupéry,Children's Fiction,1943,96,4.3,All Ages,A stranded pilot meets a young prince who travels between planets and learns what matters most.
+Life of Pi,Yann Martel,Adventure,2001,319,3.9,Adult,A boy survives a shipwreck on a lifeboat with a Bengal tiger in the Pacific Ocean.
+The Book Thief,Markus Zusak,Historical Fiction,2005,552,4.4,Teen,"Narrated by Death, a girl in Nazi Germany finds comfort in stealing books and sharing them."
+The Kite Runner,Khaled Hosseini,Literary Fiction,2003,371,4.3,Adult,A man seeks redemption for betraying his childhood friend in Afghanistan.
+A Thousand Splendid Suns,Khaled Hosseini,Literary Fiction,2007,372,4.4,Adult,Two Afghan women find friendship and strength amid decades of war and oppression.
+The Color Purple,Alice Walker,Literary Fiction,1982,295,4.2,Adult,"Through letters, a Black woman in rural Georgia finds her voice and independence."
+Things Fall Apart,Chinua Achebe,Literary Fiction,1958,209,3.7,Adult,A proud Igbo leader's life unravels as colonial rule and missionaries arrive in his village.
+The Remains of the Day,Kazuo Ishiguro,Literary Fiction,1989,258,4.1,Adult,An English butler reflects on his years of service and the love and values he missed.
+The Pillars of the Earth,Ken Follett,Historical Fiction,1989,806,4.3,Adult,"Builders, monks and nobles clash over the construction of a cathedral in medieval England."
+All the Light We Cannot See,Anthony Doerr,Historical Fiction,2014,531,4.3,Adult,A blind French girl and a German boy's paths converge during World War II.
+The Nightingale,Kristin Hannah,Historical Fiction,2015,440,4.6,Adult,Two sisters in occupied France find different ways to resist the Nazis and survive.
+The Help,Kathryn Stockett,Historical Fiction,2009,522,4.5,Adult,"In 1960s Mississippi, Black maids and a young white writer secretly record their stories."
+Kafka on the Shore,Haruki Murakami,Literary Fiction,2002,436,4.1,Adult,"A runaway teenager and an elderly man who talks to cats follow strange, converging paths."
+The God of Small Things,Arundhati Roy,Literary Fiction,1997,340,3.9,Adult,Twins in Kerala live with the tragic consequences of forbidden love and a family secret.
+The White Tiger,Aravind Adiga,Literary Fiction,2008,321,3.8,Adult,"A village boy climbs India's social ladder through cunning and a dark act, telling his story in letters."
+Midnight's Children,Salman Rushdie,Literary Fiction,1981,647,4.0,Adult,A boy born at the moment of India's independence is linked to the nation's fate through magical powers.
+The Namesake,Jhumpa Lahiri,Literary Fiction,2003,291,4.0,Adult,A son of Bengali immigrants struggles with his unusual name and identity in America.
+A Fine Balance,Rohinton Mistry,Literary Fiction,1995,603,4.4,Adult,Four strangers share a small flat in 1970s India and are bound by hardship and hope.
+Train to Pakistan,Khushwant Singh,Historical Fiction,1956,181,4.0,Adult,A peaceful border village is shattered by violence during the Partition of India.
+Godan,Premchand,Classic,1936,344,4.3,Adult,A poor farmer's dream of owning a cow reveals the hardships of rural Indian life.
+The Guide,R.K. Narayan,Classic,1958,220,4.0,Adult,A tour guide fresh out of prison is mistaken for a holy man in a small Indian village.
+Swami and Friends,R.K. Narayan,Children's Fiction,1935,176,3.9,Kids,The mischievous adventures of a schoolboy and his friends in the fictional town of Malgudi.
+The Room on the Roof,Ruskin Bond,Young Adult,1956,134,3.9,Teen,A teenage orphan in Dehradun finds friendship and freedom while living above a rooftop.
+Ponniyin Selvan,Kalki Krishnamurthy,Historical Fiction,1954,2400,4.6,All Ages,"A sweeping Tamil epic of intrigue, adventure and royal succession in the Chola empire."
+Five Point Someone,Chetan Bhagat,Young Adult,2004,269,3.4,Teen,Three friends struggle through the pressure and humor of life at an elite Indian engineering college.
+The Immortals of Meluha,Amish Tripathi,Fantasy,2010,412,3.8,Adult,A tribal chief from Tibet is revered as the legendary Neelkanth in a mythic land of an ancient India.
+The Palace of Illusions,Chitra Banerjee Divakaruni,Historical Fiction,2008,360,4.2,Adult,"The Mahabharata retold through the eyes of Draupadi, the fiery wife of the five Pandavas."
+Shantaram,Gregory David Roberts,Adventure,2003,936,4.2,Adult,"An escaped convict finds a new life, friendship and danger in the underworld of Bombay."
+Matilda,Roald Dahl,Children's Fiction,1988,240,4.3,Kids,A brilliant girl with telekinetic powers stands up to her neglectful parents and a cruel headmistress.
+Charlie and the Chocolate Factory,Roald Dahl,Children's Fiction,1964,176,4.2,Kids,A poor boy wins a golden ticket to tour Willy Wonka's extraordinary chocolate factory.
+The BFG,Roald Dahl,Children's Fiction,1982,208,4.2,Kids,A little girl befriends a kind giant who blows good dreams into the bedrooms of children.
+The Wind in the Willows,Kenneth Grahame,Children's Fiction,1908,259,4.0,Kids,"A mole, a rat, a badger and the boastful Mr. Toad share adventures along the river."
+Peter Pan,J.M. Barrie,Children's Fiction,1911,240,4.0,Kids,A boy who never grows up takes the Darling children to Neverland to face Captain Hook.
+Winnie-the-Pooh,A.A. Milne,Children's Fiction,1926,176,4.3,Kids,A cuddly bear and his friends in the Hundred Acre Wood have gentle adventures together.
+Holes,Louis Sachar,Children's Fiction,1998,233,4.1,Kids,A boy sent to a desert detention camp is forced to dig holes and uncovers a buried mystery.
+Hatchet,Gary Paulsen,Adventure,1987,195,3.7,Kids,A thirteen-year-old survives alone in the Canadian wilderness after a plane crash with only a hatchet.
+Diary of a Wimpy Kid,Jeff Kinney,Humor,2007,217,3.9,Kids,A middle schooler records his comical struggles to survive the social jungle of school.
+The Adventures of Tom Sawyer,Mark Twain,Adventure,1876,244,3.9,All Ages,"A mischievous boy gets into scrapes along the Mississippi, from buried treasure to a graveyard murder."
+Adventures of Huckleberry Finn,Mark Twain,Adventure,1884,366,3.8,All Ages,A boy and an escaped slave raft down the Mississippi River and confront the realities of society.
+Robinson Crusoe,Daniel Defoe,Adventure,1719,320,3.7,All Ages,A shipwrecked sailor survives for decades on a remote island using wit and determination.
+The Call of the Wild,Jack London,Adventure,1903,232,3.9,All Ages,"A domesticated dog is stolen and sold to the Yukon, where he rediscovers his wild instincts."
+Into the Wild,Jon Krakauer,Adventure,1996,207,3.9,Adult,The true story of a young graduate who gave up everything to live alone in the Alaskan wilderness.
+Into Thin Air,Jon Krakauer,Adventure,1997,332,4.2,Adult,A first-hand account of the deadly 1996 disaster on Mount Everest.
+Three Men in a Boat,Jerome K. Jerome,Humor,1889,256,4.0,All Ages,Three friends and a dog take a disastrous and hilarious boating holiday up the Thames.
+Catch-22,Joseph Heller,Humor,1961,453,4.0,Adult,A bomber pilot in World War II struggles with the absurd logic of military bureaucracy.
+"Right Ho, Jeeves",P.G. Wodehouse,Humor,1934,240,4.3,All Ages,The clueless Bertie Wooster's schemes go comically awry until his valet Jeeves sorts them out.
+Guards! Guards!,Terry Pratchett,Humor,1989,400,4.3,Adult,The misfit City Watch of Ankh-Morpork must stop a secret society from summoning a dragon.
+Mort,Terry Pratchett,Humor,1987,315,4.2,Adult,A farm boy becomes Death's apprentice and promptly makes a mess of the job.
+Sapiens,Yuval Noah Harari,Non-Fiction,2011,443,4.4,Adult,A sweeping history of humankind from the Stone Age to the modern era.
+Atomic Habits,James Clear,Self-Help,2018,320,4.4,Adult,A practical guide to building good habits and breaking bad ones through small changes.
+The 7 Habits of Highly Effective People,Stephen R. Covey,Self-Help,1989,372,4.1,Adult,Seven principles of personal effectiveness and character-based leadership.
+How to Win Friends and Influence People,Dale Carnegie,Self-Help,1936,288,4.2,Adult,"Timeless advice on communication, building relationships and persuading others."
+"Thinking, Fast and Slow",Daniel Kahneman,Science,2011,499,4.2,Adult,A Nobel laureate explains the two systems of thought that drive our decisions and biases.
+Man's Search for Meaning,Viktor E. Frankl,Philosophy,1946,165,4.4,Adult,A psychiatrist's account of surviving Nazi camps and finding purpose in suffering.
+The Power of Now,Eckhart Tolle,Self-Help,1997,236,4.1,Adult,A guide to spiritual awakening that encourages living fully in the present moment.
+Rich Dad Poor Dad,Robert T. Kiyosaki,Self-Help,1997,336,4.1,Adult,"Lessons on money, investing and financial independence from two contrasting father figures."
+The Psychology of Money,Morgan Housel,Self-Help,2020,252,4.4,Adult,Short stories showing how behavior and mindset matter more than intelligence in managing money.
+Deep Work,Cal Newport,Self-Help,2016,296,4.2,Adult,"Rules for focused, distraction-free work that produces valuable results in a noisy world."
+Mindset,Carol S. Dweck,Self-Help,2006,276,4.1,Adult,How believing that abilities can grow leads to greater learning and achievement.
+Quiet,Susan Cain,Self-Help,2012,333,4.1,Adult,An exploration of the strengths of introverts in a world that prizes extroversion.
+Outliers,Malcolm Gladwell,Non-Fiction,2008,309,4.1,Adult,"Examines the hidden factors, from opportunity to practice, behind extraordinary success."
+A Brief History of Time,Stephen Hawking,Science,1988,212,4.2,Adult,"A leading physicist explains black holes, the Big Bang and the nature of time for general readers."
+Cosmos,Carl Sagan,Science,1980,396,4.4,Adult,"A journey through the universe and humanity's place in it, from atoms to galaxies."
+The Selfish Gene,Richard Dawkins,Science,1976,360,4.1,Adult,"Evolution viewed from the gene's perspective, introducing the idea of the meme."
+"Guns, Germs, and Steel",Jared Diamond,Non-Fiction,1997,480,4.0,Adult,"Why some societies came to dominate others, traced to geography, agriculture and disease."
+"Surely You're Joking, Mr. Feynman!",Richard P. Feynman,Biography,1985,322,4.3,Adult,"Playful stories from the life of a curious, safe-cracking, bongo-playing physicist."
+The Immortal Life of Henrietta Lacks,Rebecca Skloot,Science,2010,381,4.0,Adult,The story of a woman whose cells were taken without her knowledge and transformed modern medicine.
+Steve Jobs,Walter Isaacson,Biography,2011,656,4.1,Adult,A biography of the Apple co-founder drawn from dozens of interviews with the man himself.
+Long Walk to Freedom,Nelson Mandela,Biography,1994,630,4.3,Adult,"Mandela's autobiography, from his village childhood to prison and the presidency of South Africa."
+The Story of My Experiments with Truth,Mahatma Gandhi,Biography,1927,464,4.1,Adult,"Gandhi's candid autobiography on his search for truth, non-violence and self-discipline."
+Becoming,Michelle Obama,Biography,2018,448,4.5,Adult,"The former First Lady reflects on her childhood in Chicago, her career and her years in the White House."
+I Am Malala,Malala Yousafzai,Biography,2013,327,4.0,Teen,A teenage girl who stood up for girls' education tells her story after surviving an attack.
+Born a Crime,Trevor Noah,Biography,2016,304,4.5,Adult,A comedian's funny and moving stories of growing up mixed-race in apartheid South Africa.
+Educated,Tara Westover,Biography,2018,334,4.5,Adult,A woman raised by survivalists in rural Idaho teaches herself enough to earn a PhD.
+Autobiography of a Yogi,Paramahansa Yogananda,Biography,1946,503,4.3,Adult,"A spiritual memoir of an Indian yogi's life, meetings with saints and teachings on meditation."
+The Discovery of India,Jawaharlal Nehru,Non-Fiction,1946,600,4.1,Adult,"Nehru's reflection on India's long history, philosophy and culture, written during imprisonment."
+Meditations,Marcus Aurelius,Philosophy,180,254,4.3,Adult,"Private notes of a Roman emperor on Stoic wisdom, duty and facing life with calm."
